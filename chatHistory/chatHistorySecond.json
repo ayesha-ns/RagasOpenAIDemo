@@ -1,0 +1,36 @@
+{
+  "chatHistory2": [
+    {
+      "role": "human",
+      "content": "How did cigarette advertising evolve in the late 19th century?"
+    },
+    {
+      "role": "system",
+      "content": "Cigarette advertising evolved in the late 19th century with the development of color lithography, which allowed companies to create attractive images to better present their products. This led to the printing of pictures onto cigarette cards, previously only used to stiffen packaging but now turned into an early marketing concept. Magazines such as Punch began carrying advertisements for different brands of cigarettes, snuff, and pipe tobacco. The distribution of free or subsidized branded cigarettes to troops during World War I and World War II also significantly helped advertising efforts."
+    },
+    {
+      "role": "human",
+      "content": "What role did color lithography play?"
+    },
+    {
+      "role": "system",
+      "content": "Color lithography allowed companies to create attractive images to better present their products, leading to the printing of pictures onto cigarette cards as an early marketing concept."
+    },
+    {
+      "role": "human",
+      "content": "Did those innovations continue into radio and television advertising later on?"
+    },
+    {
+      "role": "system",
+      "content": "Yes, the innovations in tobacco advertising did continue into radio and television advertising later on. In the 1950s and 1960s, cigarette brands frequently sponsored television shows, and after World War II, cigarette companies advertised frequently on television programs. However, in 1971, the Public Health Cigarette Smoking Act banned the advertising of cigarettes on television and radio, leading to cigarette advertising primarily taking place in magazines, newspapers, and on billboards."
+    },
+    {
+      "role": "human",
+      "content": "Can you give an example from TV advertising?"
+    },
+    {
+      "role": "system",
+      "content": "One example from TV advertising mentioned in the context is the advertisement for Winston cigarettes, which featured the slogan 'Winston tastes good like a cigarette should!' and included two gunshots in the middle of the jingle when listeners were expecting to hear the word 'cigarette'."
+    }
+  ]
+}
